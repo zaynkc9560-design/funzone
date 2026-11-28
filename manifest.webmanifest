@@ -1,0 +1,10 @@
+
+{
+  "name": "FunZone Mini Games",
+  "short_name": "FunZone",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#100d24",
+  "theme_color": "#6c3cff",
+  "description": "Five free mini games in one colorful app."
+}
